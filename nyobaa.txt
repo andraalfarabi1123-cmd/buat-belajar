@@ -1,0 +1,5 @@
+git add . : Memilih dan mendaftarkan file apa saja yang ingin kamu simpan perubahannya.
+
+git commit -m "..." : Membungkus perubahan tersebut dengan pesan keterangan, dan menyimpannya secara lokal di komputermu sebagai sebuah riwayat (checkpoint).
+
+git push origin main : Mengirim checkpoint tersebut ke internet (GitHub) agar aman dan bisa diakses dari mana saja.
